@@ -1,0 +1,36 @@
+@import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&display=swap');
+:root{--green:#20382e;--gold:#c9aa70;--cream:#f7f4ec;--ink:#26332c}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--ink);font-family:'Cairo',Tahoma,Arial,sans-serif;line-height:1.9}
+.hero{min-height:720px;position:relative;display:flex;align-items:center;justify-content:center;text-align:center;color:#fff;background-image:url('hani.jpg');background-size:cover;background-position:center 28%;padding:55px 20px}
+.hero-shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(9,17,14,.48),rgba(9,17,14,.82))}
+.hero-content{position:relative;max-width:650px;text-shadow:0 2px 12px #000}
+.eyebrow{color:#ead8b4;letter-spacing:1px}
+h1{font-size:clamp(2.5rem,8vw,4.5rem);margin:8px 0;color:#f3dfb7}
+.names{font-size:clamp(1.25rem,4vw,1.8rem);line-height:2.05;margin:15px 0}
+.names strong{color:#f3dfb7}
+.divider{color:var(--gold);font-size:2rem;margin:8px}
+.dedication{font-size:1.1rem}
+.down{display:inline-block;margin-top:25px;padding:10px 25px;border:1px solid #e4d0a5;border-radius:30px;color:white;text-decoration:none}
+main{max-width:850px;margin:auto;padding:0 18px}
+.intro{text-align:center;padding:38px 10px 20px}
+.verse{font-size:1.45rem;color:#667d55;font-weight:700}
+.section{padding:28px 0;text-align:center}
+h2{color:var(--green);font-size:1.8rem;margin-bottom:4px}
+.hint{color:#7c837c;font-size:.95rem}
+.dhikr{background:#fff;border:1px solid #e9e2d4;border-radius:16px;padding:20px;margin:15px 0;box-shadow:0 5px 18px rgba(37,48,39,.05);font-size:1.15rem}
+.dhikr p{margin:0}
+.dhikr small{display:block;color:#81877e;margin-top:8px}
+.quran{color:#526c4d;font-weight:700}
+.tasbih-section,.dua-section{background:#fff;border-radius:20px;padding:28px 20px;margin:20px 0;box-shadow:0 5px 20px rgba(37,48,39,.06)}
+.tasbih{font-size:1.35rem;color:var(--green);font-weight:700}
+.count{font-size:2.7rem;color:#a78950;font-weight:800;margin:0 0 10px}
+button{font:inherit;cursor:pointer;border:0;border-radius:30px;padding:10px 25px;margin:5px}
+.primary{background:var(--green);color:white}
+.secondary{background:#eee9df;color:#39483d}
+.dua-section>p:not(.hint){font-size:1.12rem}
+footer{text-align:center;background:var(--green);color:#f7f2e7;padding:28px 15px;margin-top:35px}
+footer p{margin:0 0 8px}
+footer span{font-size:.9rem;color:#d9c69f}
+@media(max-width:520px){.hero{min-height:680px;background-position:center 25%}.dhikr{font-size:1.02rem}.section{padding:20px 0}}
